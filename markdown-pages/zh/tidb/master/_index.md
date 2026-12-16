@@ -30,11 +30,11 @@ summary: TiDB 是 PingCAP 公司自主设计、研发的开源分布式关系型
 
 <LearningPath label="开发" icon="doc8">
 
-[开发者手册概览](https://docs.pingcap.com/zh/tidb/dev/dev-guide-overview)
+[开发者手册概览](https://docs.pingcap.com/zh/developer/)
 
-[快速开始](https://docs.pingcap.com/zh/tidb/dev/dev-guide-build-cluster-in-cloud)
+[快速开始](https://docs.pingcap.com/zh/developer/dev-guide-build-cluster-in-cloud/)
 
-[示例程序](https://docs.pingcap.com/zh/tidb/dev/dev-guide-sample-application-spring-boot)
+[连接到 TiDB](https://docs.pingcap.com/zh/developer/dev-guide-connect-to-tidb/)
 
 </LearningPath>
 
@@ -120,8 +120,6 @@ summary: TiDB 是 PingCAP 公司自主设计、研发的开源分布式关系型
 
 <LearningPath label="参考" icon="cloud-dev">
 
-[TiDB 路线图](https://docs.pingcap.com/zh/tidb/dev/tidb-roadmap)
-
 [TiDB 配置文件参数](https://docs.pingcap.com/zh/tidb/dev/tidb-configuration-file)
 
 [TiDB 命令行参数](https://docs.pingcap.com/zh/tidb/dev/command-line-flags-for-tidb-configuration)
@@ -130,7 +128,7 @@ summary: TiDB 是 PingCAP 公司自主设计、研发的开源分布式关系型
 
 [系统变量](https://docs.pingcap.com/zh/tidb/dev/system-variables)
 
-[发布历史](https://docs.pingcap.com/zh/tidb/dev/release-notes)
+[发布历史](https://docs.pingcap.com/zh/releases/tidb-self-managed)
 
 [常见问题](https://docs.pingcap.com/zh/tidb/dev/faq-overview)
 

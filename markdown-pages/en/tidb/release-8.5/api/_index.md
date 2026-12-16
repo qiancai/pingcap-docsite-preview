@@ -7,15 +7,15 @@ summary: Learn about the APIs available for TiDB Cloud and TiDB Self-Managed.
 
 TiDB provides various APIs for querying and operating clusters, managing data replication, monitoring system status, and more. This document provides an overview of the available APIs for both [TiDB Cloud](https://docs.pingcap.com/tidbcloud/) and [TiDB Self-Managed](https://docs.pingcap.com/tidb/stable/).
 
-## TiDB Cloud API (beta)
+## TiDB Cloud API (PREVIEW)
 
 [TiDB Cloud API](/api/tidb-cloud-api-overview.md) is a [REST interface](https://en.wikipedia.org/wiki/Representational_state_transfer) that provides you with programmatic access to manage administrative objects within TiDB Cloud, such as projects, clusters, backups, restores, imports, billings, and Data Service resources.
 
 | API | Description |
 | --- | --- |
-| [v1beta2](/api/tidb-cloud-api-v1beta2.md) | Manage TiDB Cloud Premium instances. |
-| [v1beta1](/api/tidb-cloud-api-v1beta1.md) | Manage TiDB Cloud Starter, Essential, and Dedicated clusters, as well as billing, Data Service, and IAM resources. |
-| [v1beta](/api/tidb-cloud-api-v1beta.md) | Manage projects, clusters, backups, imports, and restores for TiDB Cloud. |
+| [v1beta2](/api/tidb-cloud-api-v1beta2.md) | Manage TiDB Cloud Essential instances (running TiDB version `CLOUD.202603.x` or later) and TiDB Cloud Premium instances. |
+| [v1beta1](/api/tidb-cloud-api-v1beta1.md) | Manage TiDB Cloud Essential instances (running TiDB v8.5.3 or earlier), TiDB Cloud Starter instances, and TiDB Cloud Dedicated clusters, as well as billing, Data Service, and IAM resources. |
+| [v1beta](/api/tidb-cloud-api-v1beta.md) | Manage projects, clusters, backups, imports, and restores for TiDB Cloud Dedicated. |
 
 ## TiDB Self-Managed API
 

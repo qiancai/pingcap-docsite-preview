@@ -1,12 +1,12 @@
 ---
-title: PingCAP Documentation
+title: Home
 hide_sidebar: true
 hide_commit: true
 hide_leftNav: true
-summary: TiDBドキュメントでは、データ移行やアプリケーション構築など、 TiDB CloudとTiDB Self-Managedの使用方法に関するガイドとリファレンスを提供しています。TiDB TiDB Cloudは、クラウドネイティブな分散SQLデータベースのパワーに簡単にアクセスできる、フルマネージドのDatabase-as-a-Service（データベース・アズ・ア・サービス）です。TiDBは、MySQLとの互換性、水平スケーラビリティ、高可用性を備えたオープンソースの分散SQLデータベースです。開発者は、アプリケーション開発に関するドキュメントにアクセスしたり、TiDB Playground、PingCAP Education、コミュニティ参加の機会などの追加リソースを活用したりできます。
+summary: TiDBドキュメントでは、データ移行やアプリケーション構築など、 TiDB CloudとTiDB Self-Managedの使用方法に関するガイドとリファレンスを提供しています。TiDB Cloudは、クラウドネイティブな分散SQLデータベースのパワーに簡単にアクセスできる、フルマネージドのDatabase-as-a-Service（DaaS）です。TiDBは、MySQLとの互換性、水平スケーラビリティ、高可用性を備えたオープンソースの分散SQLデータベースです。開発者は、アプリケーション開発に関するドキュメントにアクセスしたり、TiDB Playground、PingCAP Education、コミュニティ参加の機会などの追加リソースを活用したりできます。
 ---
 
-<DocHomeContainer title="TiDB ドキュメント" subTitle="Explore the how-to guides and references you need to use TiDB Cloud Serverless, TiDB Cloud Dedicated and TiDB Self-Managed, migrate data, and build your applications on the database." ctaLabel="Start TiDB Cloud Serverless for Free" ctaLink="https://tidbcloud.com/free-trial">
+<DocHomeContainer title="TiDB Documentation" subTitle="Explore the how-to guides and references you need to use TiDB Cloud Starter, TiDB Cloud Dedicated and TiDB Self-Managed, migrate data, and build your applications on the database." ctaLabel="Start TiDB Cloud Starter for Free" ctaLink="https://tidbcloud.com/free-trial">
 
 <DocHomeSection label="TiDB Cloud" anchor="tidb-cloud" id="tidb-cloud">
 
@@ -20,21 +20,27 @@ TiDB Cloud は、TiDB の優れた機能すべてをクラウドに提供する�
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidbcloud/tidb-cloud-quickstart" label="Get started with TiDB Cloud Serverless" icon="cloud-getstarted-mauve">
+<DocHomeCard href="/tidbcloud/tidb-cloud-quickstart" label="Get started with TiDB Cloud Starter" icon="cloud-getstarted-mauve">
 
 TiDB Cloudを簡単に使い始めるためのガイド。
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidbcloud/dev-guide-overview" label="Developer Guide" icon="cloud-developer-mauve">
+<DocHomeCard href="/developer/" label="Developer Guide" icon="cloud-developer-mauve">
 
 アプリケーションを好みの言語やフレームワークに接続します。
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidbcloud/vector-search-overview" label="Vector Search in TiDB Cloud Serverless (Beta)" icon="cloud-vector-mauve">
+<DocHomeCard href="/ai/vector-search-overview" label="Vector Search (Beta)" icon="cloud-vector-mauve">
 
-AI アプリケーションを構築するには、 {TiDB Cloud Serverless の Vector Search のネイティブ サポートを調べてください。
+TiDB Cloud Starter の Vector Search のネイティブサポートを調べて、AI アプリケーションを構築します。
+
+</DocHomeCard>
+
+<DocHomeCard href="/tidbcloud/tidb-cloud-roadmap" label="TiDB Cloud Roadmap" icon="cloud-roadmap-mauve">
+
+TiDB Cloudの計画されている機能とリリース。
 
 </DocHomeCard>
 
@@ -70,13 +76,13 @@ TiDB Self-Managed を使い始めるための最も簡単な方法を説明し�
 
 <DocHomeCard href="/tidb/stable/production-deployment-using-tiup" label="Deploy a Local TiDB Cluster" icon="oss-deploy-blue">
 
-本番環境で TiDB をローカルにデプロイする方法を学習します。
+実本番環境で TiDB をローカルにデプロイする方法を学習します。
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidb/stable/dev-guide-overview" label="Developer Guide" icon="oss-developer-blue">
+<DocHomeCard href="/developer/" label="Developer Guide" icon="oss-developer-blue">
 
-TiDB Self-Managed を使用するアプリケーション開発者向け。
+アプリケーションを好みの言語やフレームワークに接続します。
 
 </DocHomeCard>
 
@@ -86,15 +92,9 @@ TiDB は、MySQL プロトコルおよびMySQL 5.7と MySQL 8.0 の共通機能�
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidb/dev/tidb-roadmap" label="TiDB Self-Managed Roadmap" icon="oss-roadmap-blue">
-
-TiDB Self-Managed の計画されている機能とリリース日。
-
-</DocHomeCard>
-
 </DocHomeCardContainer>
 
-オープンソースの TiDB プラットフォームは Apache 2.0 ライセンスの下でリリースされ、コミュニティによってサポートされています[GitHubでビュー](https://github.com/pingcap/tidb)
+オープンソースの TiDB プラットフォームは Apache 2.0 ライセンスの下でリリースされ、コミュニティによってサポートされています[GitHubで見る](https://github.com/pingcap/tidb)
 
 </DocHomeSection>
 
@@ -104,7 +104,7 @@ TiDB Self-Managed の計画されている機能とリリース日。
 
 <DocHomeCard href="https://www.pingcap.com/education/" label="Learning Center" icon="global-tidb-education">
 
-適切に設計されたオンライン コースとインストラクター主導のトレーニングを通じて、 TiDB Cloudと TiDB Self-Managed を学習します。
+適切に設計されたオンラインコースとインストラクター主導のトレーニングを通じて、 TiDB Cloudと TiDB Self-Managed を学習します。
 
 </DocHomeCard>
 

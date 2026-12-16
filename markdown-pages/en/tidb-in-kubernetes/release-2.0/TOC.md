@@ -16,6 +16,7 @@
   - [Component Configuration](component-configuration.md)
   - [Storage Volume Configuration](volume-configuration.md)
   - [Customize the Configuration of Kubernetes Native Resources](overlay.md)
+  - [Feature Gates](feature-gates.md)
 - Manage
   - Security
     - [Enable TLS for the MySQL Client](enable-tls-for-mysql-client.md)
@@ -45,12 +46,15 @@
     - [Suspend and Resume a TiDB Cluster](suspend-tidb-cluster.md)
     - [Restart a TiDB Cluster](restart-a-tidb-cluster.md)
     - [Destroy a TiDB Cluster](destroy-a-tidb-cluster.md)
+    - [Maintain Kubernetes Nodes](maintain-a-kubernetes-node.md)
+- Troubleshoot
+  - [Troubleshooting Tips](tips.md)
+  - [Deployment Failures](deploy-failures.md)
+  - [Cluster Exceptions](exceptions.md)
+- [FAQs](faq.md)
 - Reference
   - Architecture
     - [TiDB Operator](architecture.md)
   - [Comparison Between TiDB Operator v2 and v1](v2-vs-v1.md)
   - Tools
     - [TiDB Toolkit](tidb-toolkit.md)
-- Release Notes
-  - v2.0
-    - [2.0.0-beta.0](releases/release-2.0.0-beta.0.md)

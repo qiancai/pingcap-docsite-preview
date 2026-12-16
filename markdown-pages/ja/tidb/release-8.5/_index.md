@@ -1,11 +1,11 @@
 ---
-title: TiDB Introduction
+title: TiDB Self-Managed
 hide_sidebar: true
 hide_commit: true
 summary: TiDBは、ハイブリッドトランザクションおよび分析処理（HTAP）ワークロードをサポートするオープンソースの分散SQLデータベースです。このガイドでは、機能、 TiFlash、開発、導入、移行、保守、監視、チューニング、ツール、リファレンスに関する情報を提供します。クイックスタートから高度な設定やツールまで、TiDBのあらゆる情報を網羅しています。
 ---
 
-<LearningPathContainer platform="tidb" title="TiDBセルフマネージド" subTitle="TiDB is an open-source distributed SQL database that supports Hybrid Transactional and Analytical Processing (HTAP) workloads. Find the guide, samples, and references you need to use TiDB.">
+<LearningPathContainer platform="tidb" title="TiDB Self-Managed" subTitle="TiDB is an open-source distributed SQL database that supports Hybrid Transactional and Analytical Processing (HTAP) workloads. Find the guide, samples, and references you need to use TiDB.">
 
 <!-- Localization note for TiDB:
 
@@ -15,131 +15,129 @@ summary: TiDBは、ハイブリッドトランザクションおよび分析処�
 
 -->
 
-<LearningPath label="Learn" icon="cloud1">
+<LearningPath label="学ぶ" icon="cloud1">
 
-[TiDBセルフマネージドとは](https://docs.pingcap.com/tidb/v8.1/overview)
+[TiDB Self-Managedとは](https://docs.pingcap.com/ja/tidb/stable/overview)
 
-[特徴](https://docs.pingcap.com/tidb/v8.1/basic-features)
+[特徴](https://docs.pingcap.com/ja/tidb/stable/basic-features)
 
-[TiFlash](https://docs.pingcap.com/tidb/v8.1/tiflash-overview)
-
-</LearningPath>
-
-<LearningPath label="Try" icon="cloud5">
-
-[TiDBセルフマネージドを試してみる](https://docs.pingcap.com/tidb/v8.1/quick-start-with-tidb)
-
-[HTAPを試してみる](https://docs.pingcap.com/tidb/v8.1/quick-start-with-htap)
-
-[サンプルデータベースのインポート](https://docs.pingcap.com/tidb/v8.1/import-example-data)
+[TiFlash](https://docs.pingcap.com/ja/tidb/stable/tiflash-overview)
 
 </LearningPath>
 
-<LearningPath label="Develop" icon="doc8">
+<LearningPath label="試す" icon="cloud5">
 
-[開発者ガイドの概要](https://docs.pingcap.com/tidb/v8.1/dev-guide-overview)
+[TiDB Self-Managedを試してみる](https://docs.pingcap.com/ja/tidb/stable/quick-start-with-tidb)
 
-[クイックスタート](https://docs.pingcap.com/tidb/v8.1/dev-guide-build-cluster-in-cloud)
+[HTAPを試してみる](https://docs.pingcap.com/ja/tidb/stable/quick-start-with-htap)
 
-[アプリケーション例](https://docs.pingcap.com/tidb/v8.1/dev-guide-sample-application-java-spring-boot)
-
-</LearningPath>
-
-<LearningPath label="Deploy" icon="deploy">
-
-[ソフトウェアおよびハードウェア要件](https://docs.pingcap.com/tidb/v8.1/hardware-and-software-requirements)
-
-[TiUPを使用して TiDBクラスタをデプロイ](https://docs.pingcap.com/tidb/v8.1/production-deployment-using-tiup)
-
-[Kubernetes に TiDBクラスタをデプロイ](https://docs.pingcap.com/tidb-in-kubernetes/stable)
+[サンプルデータベースのインポート](https://docs.pingcap.com/ja/tidb/stable/import-example-data)
 
 </LearningPath>
 
-<LearningPath label="Migrate" icon="cloud3">
+<LearningPath label="開発" icon="doc8">
 
-[移行の概要](https://docs.pingcap.com/tidb/v8.1/migration-overview)
+[開発者ガイドの概要](https://docs.pingcap.com/ja/developer/)
 
-[移行ツール](https://docs.pingcap.com/tidb/v8.1/migration-tools)
+[クイックスタート](https://docs.pingcap.com/ja/developer/dev-guide-build-cluster-in-cloud/)
 
-[典型的なシナリオ](https://docs.pingcap.com/tidb/v8.1/migrate-aurora-to-tidb)
-
-</LearningPath>
-
-<LearningPath label="Maintain" icon="maintain">
-
-[クラスタのアップグレード](https://docs.pingcap.com/tidb/v8.1/upgrade-tidb-using-tiup)
-
-[クラスタのスケール](https://docs.pingcap.com/tidb/v8.1/scale-tidb-using-tiup)
-
-[クラスタデータのバックアップと復元](https://docs.pingcap.com/tidb/v8.1/backup-and-restore-overview)
-
-[毎日のチェック](https://docs.pingcap.com/tidb/v8.1/daily-check)
-
-[TiUPを使用して TiDBを管理](https://docs.pingcap.com/tidb/v8.1/maintain-tidb-using-tiup)
+[TiDB に接続する](https://docs.pingcap.com/ja/developer/dev-guide-connect-to-tidb/)
 
 </LearningPath>
 
-<LearningPath label="Monitor" icon="cloud6">
+<LearningPath label="デプロイ" icon="deploy">
 
-[Prometheus、Grafana、TiDBダッシュボードを使用する](https://docs.pingcap.com/tidb/v8.1/tidb-monitoring-framework)
+[ソフトウェアおよびハードウェア要件](https://docs.pingcap.com/ja/tidb/stable/hardware-and-software-requirements)
 
-[監視API](https://docs.pingcap.com/tidb/v8.1/tidb-monitoring-api)
+[TiUPを使用して TiDBクラスターをデプロイ](https://docs.pingcap.com/ja/tidb/stable/production-deployment-using-tiup)
 
-[アラートルール](https://docs.pingcap.com/tidb/v8.1/alert-rules)
-
-</LearningPath>
-
-<LearningPath label="Tune" icon="tidb-cloud-tune">
-
-[チューニングの概要](https://docs.pingcap.com/tidb/v8.1/performance-tuning-overview)
-
-[チューニング方法](https://docs.pingcap.com/tidb/v8.1/performance-tuning-methods)
-
-[OLTPパフォーマンスのチューニング](https://docs.pingcap.com/tidb/v8.1/performance-tuning-practices)
-
-[オペレーティングシステムの調整](https://docs.pingcap.com/tidb/v8.1/tune-operating-system)
-
-[構成の調整](https://docs.pingcap.com/tidb/v8.1/configure-memory-usage)
-
-[SQLパフォーマンスのチューニング](https://docs.pingcap.com/tidb/v8.1/sql-tuning-overview)
+[Kubernetes に TiDBクラスターをデプロイ](https://docs.pingcap.com/ja/tidb/stable/tidb-in-kubernetes/)
 
 </LearningPath>
 
-<LearningPath label="Tools" icon="doc7">
+<LearningPath label="移行" icon="cloud3">
 
-[TiUP](https://docs.pingcap.com/tidb/v8.1/tiup-overview)
+[移行の概要](https://docs.pingcap.com/ja/tidb/stable/migration-overview)
 
-[TiDB Operator](https://docs.pingcap.com/tidb/v8.1/tidb-operator-overview)
+[移行ツール](https://docs.pingcap.com/ja/tidb/stable/migration-tools)
 
-[TiDB データ移行 (DM)](https://docs.pingcap.com/tidb/v8.1/dm-overview)
-
-[TiDB Lightning](https://docs.pingcap.com/tidb/v8.1/tidb-lightning-overview)
-
-[Dumpling](https://docs.pingcap.com/tidb/v8.1/dumpling-overview)
-
-[TiCDC](https://docs.pingcap.com/tidb/v8.1/ticdc-overview)
-
-[バックアップと復元 (BR)](https://docs.pingcap.com/tidb/v8.1/backup-and-restore-overview)
-
-[PingCAPクリニック](https://docs.pingcap.com/tidb/v8.1/clinic-introduction)
+[典型的なシナリオ](https://docs.pingcap.com/ja/tidb/stable/migrate-aurora-to-tidb)
 
 </LearningPath>
 
-<LearningPath label="Reference" icon="cloud-dev">
+<LearningPath label="管理" icon="maintain">
 
-[TiDB ロードマップ](https://docs.pingcap.com/tidb/dev/tidb-roadmap)
+[クラスターのアップグレード](https://docs.pingcap.com/ja/tidb/stable/upgrade-tidb-using-tiup)
 
-[TiDBコンフィグレーションファイルのパラメータ](https://docs.pingcap.com/tidb/v8.1/tidb-configuration-file)
+[クラスターのスケール](https://docs.pingcap.com/ja/tidb/stable/scale-tidb-using-tiup)
 
-[TiDB コマンドラインフラグ](https://docs.pingcap.com/tidb/v8.1/command-line-flags-for-tidb-configuration)
+[クラスターデータのバックアップと復元](https://docs.pingcap.com/ja/tidb/stable/backup-and-restore-overview)
 
-[TiDBコントロール](https://docs.pingcap.com/tidb/v8.1/tidb-control)
+[毎日のチェック](https://docs.pingcap.com/ja/tidb/stable/daily-check)
 
-[システム変数](https://docs.pingcap.com/tidb/v8.1/system-variables)
+[TiUPを使用して TiDBを管理](https://docs.pingcap.com/ja/tidb/stable/maintain-tidb-using-tiup)
 
-[リリースノート](https://docs.pingcap.com/tidb/v8.1/release-notes)
+</LearningPath>
 
-[FAQの概要](https://docs.pingcap.com/tidb/v8.1/faq-overview)
+<LearningPath label="監視" icon="cloud6">
+
+[Prometheus、Grafana、TiDB Dashboardを使用する](https://docs.pingcap.com/ja/tidb/stable/tidb-monitoring-framework)
+
+[監視API](https://docs.pingcap.com/ja/tidb/stable/tidb-monitoring-api)
+
+[アラートルール](https://docs.pingcap.com/ja/tidb/stable/alert-rules)
+
+</LearningPath>
+
+<LearningPath label="チューニング" icon="tidb-cloud-tune">
+
+[チューニングの概要](https://docs.pingcap.com/ja/tidb/stable/performance-tuning-overview)
+
+[チューニング方法](https://docs.pingcap.com/ja/tidb/stable/performance-tuning-methods)
+
+[OLTPパフォーマンスのチューニング](https://docs.pingcap.com/ja/tidb/stable/performance-tuning-practices)
+
+[オペレーティングシステムの調整](https://docs.pingcap.com/ja/tidb/stable/tune-operating-system)
+
+[構成の調整](https://docs.pingcap.com/ja/tidb/stable/configure-memory-usage)
+
+[SQLパフォーマンスのチューニング](https://docs.pingcap.com/ja/tidb/stable/sql-tuning-overview)
+
+</LearningPath>
+
+<LearningPath label="ツール" icon="doc7">
+
+[TiUP](https://docs.pingcap.com/ja/tidb/stable/tiup-overview)
+
+[TiDB Operator](https://docs.pingcap.com/ja/tidb/stable/tidb-operator-overview)
+
+[TiDB Data Migration (DM)](https://docs.pingcap.com/ja/tidb/stable/dm-overview)
+
+[TiDB Lightning](https://docs.pingcap.com/ja/tidb/stable/tidb-lightning-overview)
+
+[Dumpling](https://docs.pingcap.com/ja/tidb/stable/dumpling-overview)
+
+[TiCDC](https://docs.pingcap.com/ja/tidb/stable/ticdc-overview)
+
+[Backup & Restore (BR)](https://docs.pingcap.com/ja/tidb/stable/backup-and-restore-overview)
+
+[PingCAP Clinic](https://docs.pingcap.com/ja/tidb/stable/clinic-introduction)
+
+</LearningPath>
+
+<LearningPath label="リファレンス" icon="cloud-dev">
+
+[TiDB設定ファイルのパラメーター](https://docs.pingcap.com/ja/tidb/stable/tidb-configuration-file)
+
+[TiDB コマンドラインフラグ](https://docs.pingcap.com/ja/tidb/stable/command-line-flags-for-tidb-configuration)
+
+[TiDBコントロール](https://docs.pingcap.com/ja/tidb/stable/tidb-control)
+
+[システム変数](https://docs.pingcap.com/ja/tidb/stable/system-variables)
+
+[リリースノート](https://docs.pingcap.com/ja/releases/tidb-self-managed/)
+
+[FAQの概要](https://docs.pingcap.com/ja/tidb/stable/faq-overview)
 
 </LearningPath>
 

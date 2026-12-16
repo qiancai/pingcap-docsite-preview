@@ -3,6 +3,7 @@ title: TiDB on Kubernetes 用户文档
 summary: 了解 TiDB on Kubernetes 的用户文档。
 hide_sidebar: true
 hide_commit: true
+aliases: ['/docs-cn/tidb-in-kubernetes/dev/']
 ---
 
 <LearningPathContainer platform="tidb-operator" title="TiDB on Kubernetes" subTitle="使用 PingCAP 提供的 TiDB Operator，你可以在公有云或自托管的 Kubernetes 集群上自动运维 TiDB 集群，实现 TiDB 在 Kubernetes 上的无缝运行。">
@@ -67,7 +68,7 @@ hide_commit: true
 
 <LearningPath label="参考" icon="cloud-dev">
 
-[API 参考文档](<https://github.com/pingcap/tidb-operator/blob/v1.6.3/docs/api-references/docs.md>)
+[API 参考文档](<https://github.com/pingcap/tidb-operator/blob/v1.6.6/docs/api-references/docs.md>)
 
 [工具](https://docs.pingcap.com/zh/tidb-in-kubernetes/v1.6/tidb-toolkit)
 

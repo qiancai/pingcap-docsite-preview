@@ -16,6 +16,7 @@
   - [组件配置](component-configuration.md)
   - [存储卷配置](volume-configuration.md)
   - [自定义 Kubernetes 原生资源的配置](overlay.md)
+  - [特性门控](feature-gates.md)
 - 运维管理
   - 安全
     - [为 MySQL 客户端开启 TLS](enable-tls-for-mysql-client.md)
@@ -45,12 +46,15 @@
     - [挂起和恢复 TiDB 集群](suspend-tidb-cluster.md)
     - [重启 TiDB 集群](restart-a-tidb-cluster.md)
     - [销毁 TiDB 集群](destroy-a-tidb-cluster.md)
+    - [维护 TiDB 集群所在的 Kubernetes 节点](maintain-a-kubernetes-node.md)
+- 故障诊断
+  - [使用技巧](tips.md)
+  - [部署错误](deploy-failures.md)
+  - [集群异常](exceptions.md)
+- [常见问题](faq.md)
 - 参考
   - 架构
     - [TiDB Operator 架构](architecture.md)
   - [TiDB Operator v2 和 v1 的对比](v2-vs-v1.md)
   - 工具
     - [TiDB Toolkit](tidb-toolkit.md)
-- 版本发布历史
-  - v2.0
-    - [2.0.0-beta.0](releases/release-2.0.0-beta.0.md)

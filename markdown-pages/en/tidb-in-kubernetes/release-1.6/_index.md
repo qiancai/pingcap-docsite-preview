@@ -3,6 +3,7 @@ title: TiDB on Kubernetes Documentation
 summary: Learn about TiDB on Kubernetes documentation.
 hide_sidebar: true
 hide_commit: true
+aliases: ['/docs/tidb-in-kubernetes/dev/']
 ---
 
 <LearningPathContainer platform="tidb-operator" title="TiDB on Kubernetes" subTitle="Using TiDB Operator provided by PingCAP, you can run and maintain TiDB seamlessly on the Kubernetes clusters deployed on a public cloud or in a self-managed environment.">
@@ -67,7 +68,7 @@ hide_commit: true
 
 <LearningPath label="Reference" icon="cloud-dev">
 
-[API Docs](<https://github.com/pingcap/tidb-operator/blob/v1.6.3/docs/api-references/docs.md>)
+[API Docs](<https://github.com/pingcap/tidb-operator/blob/v1.6.6/docs/api-references/docs.md>)
 
 [Tools](https://docs.pingcap.com/tidb-in-kubernetes/v1.6/tidb-toolkit)
 

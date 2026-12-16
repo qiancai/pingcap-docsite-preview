@@ -4,7 +4,7 @@ hide_sidebar: true
 hide_commit: true
 ---
 
-<LearningPathContainer platform="tidb" title="TiDB" subTitle="TiDB 是 PingCAP 公司自主设计、研发的开源分布式关系型数据库。您可以在这里查看概念介绍、操作指南、应用开发、参考等产品文档。">
+<LearningPathContainer platform="tidb" title="TiDB" subTitle="TiDB 是平凯星辰公司自主设计、研发的开源分布式关系型数据库。您可以在这里查看概念介绍、操作指南、应用开发、参考等产品文档。">
 
 <LearningPath label="了解" icon="cloud1">
 
@@ -28,11 +28,11 @@ hide_commit: true
 
 <LearningPath label="开发" icon="doc8">
 
-[开发者手册概览](https://docs.pingcap.com/zh/tidb/v7.1/dev-guide-overview)
+[开发者手册概览](https://docs.pingcap.com/zh/developer/)
 
-[快速开始](https://docs.pingcap.com/zh/tidb/v7.1/dev-guide-build-cluster-in-cloud)
+[快速开始](https://docs.pingcap.com/zh/developer/dev-guide-build-cluster-in-cloud/)
 
-[示例程序](https://docs.pingcap.com/zh/tidb/v7.1/dev-guide-sample-application-spring-boot)
+[连接到 TiDB](https://docs.pingcap.com/zh/developer/dev-guide-connect-to-tidb/)
 
 </LearningPath>
 
@@ -118,8 +118,6 @@ hide_commit: true
 
 <LearningPath label="参考" icon="cloud-dev">
 
-[TiDB 路线图](https://docs.pingcap.com/zh/tidb/dev/tidb-roadmap)
-
 [TiDB 配置文件参数](https://docs.pingcap.com/zh/tidb/v7.1/tidb-configuration-file)
 
 [TiDB 命令行参数](https://docs.pingcap.com/zh/tidb/v7.1/command-line-flags-for-tidb-configuration)
@@ -128,7 +126,7 @@ hide_commit: true
 
 [系统变量](https://docs.pingcap.com/zh/tidb/v7.1/system-variables)
 
-[发布历史](https://docs.pingcap.com/zh/tidb/v7.1/release-notes)
+[发布历史](https://docs.pingcap.com/zh/releases/tidb-self-managed/)
 
 [常见问题](https://docs.pingcap.com/zh/tidb/v7.1/faq-overview)
 

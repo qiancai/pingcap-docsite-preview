@@ -32,21 +32,15 @@ TiDB 简介，核心特性与应用场景
 
 </DocHomeCard>
 
-<DocHomeCard href="/zh/tidb/stable/dev-guide-overview" label="开发者指南" icon="oss-developer-blue">
+<DocHomeCard href="/zh/developer/" label="开发者指南" icon="oss-developer-blue">
 
-为应用程序开发者编写的开发者手册
+用熟悉的语言或框架连接到 TiDB
 
 </DocHomeCard>
 
 <DocHomeCard href="/zh/tidb/stable/mysql-compatibility" label="与 MySQL 兼容性对比" icon="oss-mysql-blue">
 
 TiDB 高度兼容 MySQL 协议，以及 MySQL 5.7 和 MySQL 8.0 常用的功能及语法
-
-</DocHomeCard>
-
-<DocHomeCard href="/zh/tidb/dev/tidb-roadmap" label="TiDB 路线图" icon="oss-roadmap-blue">
-
-提前了解 TiDB 的未来规划，关注开发进展，了解关键里程碑，并对开发工作提出反馈
 
 </DocHomeCard>
 
@@ -66,15 +60,15 @@ TiDB Cloud 核心特性与应用场景简介
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidbcloud/tidb-cloud-quickstart" label="快速上手 TiDB Cloud Serverless" icon="cloud-getstarted-mauve">
+<DocHomeCard href="/tidbcloud/tidb-cloud-quickstart" label="快速上手 TiDB Cloud Starter" icon="cloud-getstarted-mauve">
 
 快速了解和使用 TiDB Cloud
 
 </DocHomeCard>
 
-<DocHomeCard href="/tidbcloud/dev-guide-overview" label="开发者指南" icon="cloud-developer-mauve">
+<DocHomeCard href="/zh/developer/" label="开发者指南" icon="cloud-developer-mauve">
 
-使用你熟悉的语言或框架连接到 TiDB Cloud Serverless
+使用你熟悉的语言或框架连接到 TiDB Cloud Starter
 
 </DocHomeCard>
 
@@ -90,25 +84,25 @@ TiDB Cloud 核心特性与应用场景简介
 
 <DocHomeCardContainer>
 
-<DocHomeCard href="https://pingcap.com/zh/education" label="学习中心" icon="global-tidb-education">
+<DocHomeCard href="https://learn.pingkai.cn/learner/course" label="课程中心" icon="global-tidb-education">
 
 提供众多免费课程，助您深入学习 TiDB，成为 TiDB 技术专家
 
 </DocHomeCard>
 
-<DocHomeCard href="https://tidb.net" label="TiDB 社区" icon="global-tidb-community">
+<DocHomeCard href="https://pingkai.cn/tidbcommunity" label="TiDB 社区" icon="global-tidb-community">
 
 开发者、用户、Contributor、合作伙伴一起建立的学习和分享平台
 
 </DocHomeCard>
 
-<DocHomeCard href="https://pingcap.com/zh/blog" label="TiDB 博客" icon="global-tidb-blog">
+<DocHomeCard href="https://pingkai.cn/tidbcommunity/blog" label="博客文章" icon="global-tidb-blog">
 
 满满的技术干货、深度解读、技术分享
 
 </DocHomeCard>
 
-<DocHomeCard href="https://asktug.com" label="Ask TiDB User Group" icon="global-tidb-asktug">
+<DocHomeCard href="https://pingkai.cn/tidbcommunity/forum" label="Ask TiDB User Group" icon="global-tidb-asktug">
 
 互助交流，有问有答
 

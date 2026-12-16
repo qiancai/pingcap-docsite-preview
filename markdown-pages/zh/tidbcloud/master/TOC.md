@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD007 -->
 <!-- markdownlint-disable MD041 -->
 
-# 目录 <!--Corresponding EN commit: b7469123c65aa8409bf754e4a7909e16d8ed3082-->
+# 目录
 
 ## 快速开始
 
@@ -20,7 +20,7 @@
   - [事务](/tidb-cloud/transaction-concepts.md)
   - [SQL](/tidb-cloud/sql-concepts.md)
   - [AI 功能](/tidb-cloud/ai-feature-concepts.md)
-  - [数据服务](/tidb-cloud/data-service-concepts.md) ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+  - [数据服务](/tidb-cloud/data-service-concepts.md) ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
   - [可扩展性](/tidb-cloud/scalability-concepts.md)
   - [高可用性](/tidb-cloud/high-availability-with-multi-az.md)
   - [监控](/tidb-cloud/monitoring-concepts.md)
@@ -30,11 +30,12 @@
 
 ## 指南
 
-- 管理集群
-  - 规划集群
-    - [选择集群套餐](/tidb-cloud/select-cluster-tier.md)
-    - [确定 TiDB 的大小](/tidb-cloud/size-your-cluster.md)
-    - [TiDB Cloud 性能参考](/tidb-cloud/tidb-cloud-performance-reference.md)
+- 规划你的集群
+  - [选择 TiDB Cloud 方案](/tidb-cloud/select-cluster-tier.md)
+  - [确定 TiDB 的大小](/tidb-cloud/size-your-cluster.md)
+  - [TiDB Cloud 性能参考](/tidb-cloud/tidb-cloud-performance-reference.md)
+- [管理 TiDB Cloud 资源和项目](/tidb-cloud/manage-projects-and-resources.md)
+- 管理 TiDB Cloud Dedicated 集群
   - [创建 TiDB Cloud Dedicated 集群](/tidb-cloud/create-tidb-cluster.md)
   - 连接到 TiDB Cloud Dedicated 集群
     - [网络连接概述](/tidb-cloud/connect-to-tidb-cluster.md)
@@ -48,7 +49,7 @@
   - [备份和恢复 TiDB Cloud Dedicated 数据](/tidb-cloud/backup-and-restore.md)
   - [暂停或恢复 TiDB Cloud Dedicated 集群](/tidb-cloud/pause-or-resume-tidb-cluster.md)
   - [配置维护窗口](/tidb-cloud/configure-maintenance-window.md)
-  - 使用带有 TiFlash 的 HTAP 集群
+  - 使用 TiFlash 实现 HTAP
     - [TiFlash 简介](/tiflash/tiflash-overview.md)
     - [构建 TiFlash 副本](/tiflash/create-tiflash-replicas.md)
     - [使用 TiDB 读取 TiFlash](/tiflash/use-tidb-to-read-tiflash.md)
@@ -67,7 +68,11 @@
       - [通过电子邮件订阅](/tidb-cloud/monitor-alert-email.md)
       - [通过 Slack 订阅](/tidb-cloud/monitor-alert-slack.md)
       - [通过 Zoom 订阅](/tidb-cloud/monitor-alert-zoom.md)
-    - [集群事件](/tidb-cloud/tidb-cloud-events.md)
+      - [通过 Flashduty 订阅](/tidb-cloud/monitor-alert-flashduty.md)
+      - [通过 PagerDuty 订阅](/tidb-cloud/monitor-alert-pagerduty.md)
+      - [通过 Webhook 订阅](/tidb-cloud/monitor-alert-webhook.md)
+      - [通过 Lark 订阅](/tidb-cloud/monitor-alert-lark.md)
+    - [事件](/tidb-cloud/tidb-cloud-events.md)
     - 第三方指标集成
       - [概览](/tidb-cloud/third-party-monitoring-integrations.md)
       - [迁移 Datadog 和 New Relic 集成](/tidb-cloud/migrate-metrics-integrations.md)
@@ -131,6 +136,7 @@
   - 优化资源分配
     - [资源分配概览](/tidb-cloud/optimize-resource-allocation.md)
     - 资源管理
+      - [校准资源](/tidb-cloud/calibrate-resource.md)
       - [使用资源管控 (Resource Control) 实现资源组限制和流控](/tidb-resource-control-ru-groups.md)
       - [管理资源消耗超出预期的查询 (Runaway Queries)](/tidb-resource-control-runaway-queries.md)
       - [限制后台任务资源使用](/tidb-resource-control-background-tasks.md)
@@ -140,8 +146,8 @@
   - 通过 TiProxy 管理连接
     - [TiProxy 概览](/tidb-cloud/tiproxy-overview-for-cloud.md)
     - [管理 TiProxy](/tidb-cloud/tiproxy-management.md)
-  - [升级 TiDB 集群](/tidb-cloud/upgrade-tidb-cluster.md)
-  - [删除 TiDB 集群](/tidb-cloud/delete-tidb-cluster.md)
+  - [升级 TiDB 版本](/tidb-cloud/upgrade-tidb-cluster.md)
+  - [删除 TiDB Cloud Dedicated 集群](/tidb-cloud/delete-tidb-cluster.md)
 - 迁移或导入数据
   - [概览](/tidb-cloud/tidb-cloud-migration-overview.md)
   - 将数据迁移到 TiDB Cloud
@@ -163,17 +169,13 @@
     - [导入数据的 CSV 配置](/tidb-cloud/csv-config-for-import-data.md)
     - [排查从 Amazon S3 导入数据期间的访问被拒绝错误](/tidb-cloud/troubleshoot-import-access-denied-error.md)
     - [数据迁移的预检查错误、迁移错误和警报](/tidb-cloud/tidb-cloud-dm-precheck-and-troubleshooting.md)
-    - [将 AWS DMS 连接到 TiDB Cloud 集群](/tidb-cloud/tidb-cloud-connect-aws-dms.md)
+    - [将 AWS DMS 连接到 TiDB Cloud](/tidb-cloud/tidb-cloud-connect-aws-dms.md)
 - 探索数据
-  - [SQL 编辑器中的 Chat2Query](/tidb-cloud/explore-data-with-chat2query.md) ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+  - [SQL 编辑器](/tidb-cloud/explore-data-with-sql-editor.md) ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
   - [SQL 代理账户](/tidb-cloud/sql-proxy-account.md)
-- 数据服务 ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+- 数据服务 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
   - [概述](/tidb-cloud/data-service-overview.md)
   - [快速上手](/tidb-cloud/data-service-get-started.md)
-  - Chat2Query API
-    - [快速上手](/tidb-cloud/use-chat2query-api.md)
-    - [启动多轮 Chat2Query](/tidb-cloud/use-chat2query-sessions.md)
-    - [使用知识库](/tidb-cloud/use-chat2query-knowledge.md)
   - [管理数据应用](/tidb-cloud/data-service-manage-data-app.md)
   - [管理端点](/tidb-cloud/data-service-manage-endpoint.md)
   - [API 密钥](/tidb-cloud/data-service-api-key.md)
@@ -185,17 +187,19 @@
   - [数据应用配置文件](/tidb-cloud/data-service-app-config-files.md)
   - [响应和状态代码](/tidb-cloud/data-service-response-and-status-code.md)
 - 同步数据
-  - [Changefeed 概述](/tidb-cloud/changefeed-overview.md)
+  - [Changefeed](/tidb-cloud/changefeed-overview.md)
   - [到 MySQL Sink](/tidb-cloud/changefeed-sink-to-mysql.md)
   - [到 Kafka Sink](/tidb-cloud/changefeed-sink-to-apache-kafka.md)
   - [到 Pulsar Sink](/tidb-cloud/changefeed-sink-to-apache-pulsar.md)
   - [到 TiDB Cloud Sink](/tidb-cloud/changefeed-sink-to-tidb-cloud.md)
   - [到云存储](/tidb-cloud/changefeed-sink-to-cloud-storage.md)
+  - [到 TiDB Cloud Lake](/tidb-cloud/data-pipeline-dedicated-sink-to-lake.md)
   - 参考
     - [在 AWS 中设置自托管 Kafka Private Link 服务](/tidb-cloud/setup-aws-self-hosted-kafka-private-link-service.md)
     - [在 Azure 中设置自托管 Kafka Private Link 服务](/tidb-cloud/setup-azure-self-hosted-kafka-private-link-service.md)
     - [在 Google Cloud 中设置自托管 Kafka Private Service Connect](/tidb-cloud/setup-self-hosted-kafka-private-service-connect.md)
     - [为 Changefeed 设置 Private Endpoint](/tidb-cloud/set-up-sink-private-endpoint.md)
+    - [TiDB Cloud Lake 的 Data Pipeline SQL 兼容性](/tidb-cloud/data-pipeline-lake-sql-compatibility.md)
 - 安全
   - [安全概览](/tidb-cloud/security-overview.md)
   - 身份访问控制
@@ -218,7 +222,7 @@
   - 数据库访问控制
     - [配置集群密码设置](/tidb-cloud/configure-security-settings.md)
   - 审计管理
-    - [数据库审计日志](/tidb-cloud/tidb-cloud-auditing.md)
+    - [数据库审计日志](/tidb-cloud/tidb-cloud-auditing.md) ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [控制台审计日志](/tidb-cloud/tidb-cloud-console-auditing.md)
 - 账单
   - [发票](/tidb-cloud/tidb-cloud-billing.md#invoices)
@@ -268,6 +272,7 @@
     - 属性
       - [AUTO_INCREMENT](/auto-increment.md)
       - [AUTO_RANDOM](/auto-random.md)
+      - [_tidb_rowid](/tidb-rowid.md)
       - [SHARD_ROW_ID_BITS](/shard-row-id-bits.md)
     - [字面值](/literal-values.md)
     - [Schema 对象名](/schema-object-names.md)
@@ -587,7 +592,7 @@
     - [介绍](/tidb-distributed-execution-framework.md)
     - [TiDB 全局排序](/tidb-global-sort.md)
   - [TiDB Cloud Dedicated 限制和配额](/tidb-cloud/limitations-and-quotas.md)
-  - [TiDB Cloud 上的 SQL 功能限制](/tidb-cloud/limited-sql-features.md)
+  - [TiDB Cloud Dedicated 上的 SQL 功能限制](/tidb-cloud/limited-sql-features.md)
   - [TiDB 限制](/tidb-limitations.md)
   - 基准测试
     - TiDB v8.5
@@ -608,6 +613,7 @@
       - [Sysbench 性能测试报告](/tidb-cloud/v6.5-performance-benchmarking-with-sysbench.md)
   - [系统变量](/system-variables.md)
   - [服务器状态变量](/status-variables.md)
+  - [权限管理](/privilege-management.md)
   - [表库过滤](/table-filter.md)
   - [外部存储服务的 URI 格式](/external-storage-uri.md)
   - [内嵌于 DDL 的 Analyze](/ddl_embedded_analyze.md)
@@ -625,6 +631,8 @@
       - [通过 Zoom 订阅](/tidb-cloud/monitor-alert-zoom.md)
       - [通过 Flashduty 订阅](/tidb-cloud/monitor-alert-flashduty.md)
       - [通过 PagerDuty 订阅](/tidb-cloud/monitor-alert-pagerduty.md)
+      - [通过 Webhook 订阅](/tidb-cloud/monitor-alert-webhook.md)
+      - [通过 Lark 订阅](/tidb-cloud/monitor-alert-lark.md)
     - Connected：通过 IM 创建工单并订阅更新
       - [通过 Slack 创建工单并订阅工单更新](/tidb-cloud/connected-slack-ticket-creation.md)
       - [通过 Lark 创建工单并订阅工单更新](/tidb-cloud/connected-lark-ticket-creation.md)
@@ -639,3 +647,4 @@
 ## _BUILD_ALLOWLIST
 
 - [Manage Database Users and Roles](/tidb-cloud/configure-sql-users.md)
+- [数据库审计日志（旧版）](/tidb-cloud/tidb-cloud-auditing-legacy.md)

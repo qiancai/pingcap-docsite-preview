@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD007 -->
 <!-- markdownlint-disable MD041 -->
 
-# 目录 <!--Corresponding EN commit: b7469123c65aa8409bf754e4a7909e16d8ed3082-->
+# 目录
 
 ## 快速开始
 
@@ -12,7 +12,7 @@
 - 快速上手
   - [试用 TiDB Cloud](/tidb-cloud/tidb-cloud-quickstart.md)
   - [试用 HTAP](/tidb-cloud/tidb-cloud-htap-quickstart.md)
-  - [试用 TiDB Cloud CLI](/tidb-cloud/get-started-with-cli.md)
+  - [试用 TiDB Cloud CLI (ticloud)](/tidb-cloud/get-started-with-cli.md)
 - 关键概念
   - [概览](/tidb-cloud/key-concepts.md)
   - [架构](/tidb-cloud/architecture-concepts.md)
@@ -28,22 +28,18 @@
 
 ## 指南
 
-- 管理集群
-  - [选择集群套餐](/tidb-cloud/select-cluster-tier.md)
-  - 管理 TiDB Cloud 集群
-    - [创建 TiDB Cloud 集群](/tidb-cloud/create-tidb-cluster-serverless.md)
-    - 连接到 TiDB Cloud 集群
-      - [网络连接概述](/tidb-cloud/connect-to-tidb-cluster-serverless.md)
-      - [通过 Public Endpoint 连接](/tidb-cloud/connect-via-standard-connection-serverless.md)
-      - [通过 AWS Private Endpoint 连接](/tidb-cloud/set-up-private-endpoint-connections-serverless.md)
-      - [通过 Alibaba Cloud Private Endpoint 连接](/tidb-cloud/set-up-private-endpoint-connections-on-alibaba-cloud.md)
-    - 分支 ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
-      - [概览](/tidb-cloud/branch-overview.md)
-      - [管理分支](/tidb-cloud/branch-manage.md)
-      - [GitHub 集成](/tidb-cloud/branch-github-integration.md)
-    - [备份和恢复 TiDB Cloud 数据](/tidb-cloud/backup-and-restore-serverless.md)
-    - [从 TiDB Cloud 导出数据](/tidb-cloud/serverless-export.md)
-  - 使用带有 TiFlash 的 HTAP 集群
+- [选择 TiDB Cloud 方案](/tidb-cloud/select-cluster-tier.md)
+- [管理 TiDB Cloud 资源和项目](/tidb-cloud/manage-projects-and-resources.md)
+- 管理 TiDB Cloud Essential 实例
+  - [创建 TiDB Cloud Essential 实例](/tidb-cloud/create-tidb-cluster-serverless.md)
+  - 连接到你的 TiDB Cloud Essential 实例
+    - [网络连接概述](/tidb-cloud/connect-to-tidb-cluster-serverless.md)
+    - [通过 Public Endpoint 连接](/tidb-cloud/connect-via-standard-connection-serverless.md)
+    - [通过 AWS Private Endpoint 连接](/tidb-cloud/set-up-private-endpoint-connections-serverless.md)
+    - [通过 Alibaba Cloud Private Endpoint 连接](/tidb-cloud/set-up-private-endpoint-connections-on-alibaba-cloud.md)
+  - [备份和恢复 TiDB Cloud 数据](/tidb-cloud/backup-and-restore-serverless.md)
+  - [从 TiDB Cloud 导出数据](/tidb-cloud/serverless-export.md)
+  - 使用 TiFlash 实现 HTAP
     - [TiFlash 简介](/tiflash/tiflash-overview.md)
     - [构建 TiFlash 副本](/tiflash/create-tiflash-replicas.md)
     - [使用 TiDB 读取 TiFlash](/tiflash/use-tidb-to-read-tiflash.md)
@@ -57,15 +53,25 @@
   - 监控和告警
     - [概览](/tidb-cloud/monitor-tidb-cluster.md)
     - [内置指标](/tidb-cloud/built-in-monitoring.md)
+    - [Top RU](/tidb-cloud/top-ru.md) ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+    - [Statement Insight](/tidb-cloud/statement-insight.md) ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [内置告警](/tidb-cloud/monitor-built-in-alerting.md)
+    - [将 TiDB Cloud 与 Prometheus 和 Grafana 集成](/tidb-cloud/prometheus-grafana-integration.md)
     - 订阅告警通知
       - [通过邮件订阅](/tidb-cloud/monitor-alert-email.md)
       - [通过 Slack 订阅](/tidb-cloud/monitor-alert-slack.md)
       - [通过 Zoom 订阅](/tidb-cloud/monitor-alert-zoom.md)
-    - [集群事件](/tidb-cloud/tidb-cloud-events.md)
+      - [通过 Flashduty 订阅](/tidb-cloud/monitor-alert-flashduty.md)
+      - [通过 PagerDuty 订阅](/tidb-cloud/monitor-alert-pagerduty.md)
+      - [通过 Webhook 订阅](/tidb-cloud/monitor-alert-webhook.md)
+      - [通过 Lark 订阅](/tidb-cloud/monitor-alert-lark.md)
+    - [事件](/tidb-cloud/tidb-cloud-events.md)
+    - [集成 TiDB Cloud 与 Datadog](/tidb-cloud/monitor-datadog-integration-for-tidb-x.md)
+    - [集成 TiDB Cloud 与 New Relic](/tidb-cloud/monitor-new-relic-integration-for-tidb-x.md)
   - 性能调优
     - [概览](/tidb-cloud/tidb-cloud-tune-performance-overview.md)
     - [分析性能](/tidb-cloud/tune-performance.md)
+    - [使用 Plan Replayer 排查 SQL 性能问题](/tidb-cloud/plan-replayer.md)
     - SQL 调优
       - [概览](/tidb-cloud/tidb-cloud-sql-tuning-overview.md)
       - 理解 TiDB 执行计划
@@ -115,8 +121,8 @@
        - [GC 机制简介](/garbage-collection-overview.md)
        - [GC 配置](/garbage-collection-configuration.md)
     - [TiFlash 调优](/tiflash/tune-tiflash-performance.md)
-  - [升级 TiDB 集群](/tidb-cloud/upgrade-tidb-cluster.md)
-  - [删除 TiDB 集群](/tidb-cloud/delete-tidb-cluster.md)
+  - [升级 TiDB 版本](/tidb-cloud/upgrade-tidb-cluster.md)
+  - [删除 TiDB Cloud Essential 实例](/tidb-cloud/delete-tidb-cluster.md)
 - 迁移或导入数据
   - [概览](/tidb-cloud/tidb-cloud-migration-overview.md)
   - 将数据迁移到 TiDB Cloud
@@ -137,11 +143,15 @@
     - [数据导入的命名约定](/tidb-cloud/naming-conventions-for-data-import.md)
     - [导入数据的 CSV 配置](/tidb-cloud/csv-config-for-import-data.md)
     - [排查从 Amazon S3 导入数据期间的访问被拒绝错误](/tidb-cloud/troubleshoot-import-access-denied-error.md)
-    - [将 AWS DMS 连接到 TiDB Cloud 集群](/tidb-cloud/tidb-cloud-connect-aws-dms.md)
-- 同步数据 ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
-  - [Changefeed 概述](/tidb-cloud/essential-changefeed-overview.md)
+    - [将 AWS DMS 连接到 TiDB Cloud](/tidb-cloud/tidb-cloud-connect-aws-dms.md)
+- 同步数据 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+  - [Changefeed](/tidb-cloud/essential-changefeed-overview.md)
   - [同步到 MySQL](/tidb-cloud/essential-changefeed-sink-to-mysql.md)
   - [同步到 Apache Kafka](/tidb-cloud/essential-changefeed-sink-to-kafka.md)
+  - [同步到 Cloud Storage](/tidb-cloud/changefeed-sink-to-cloud-storage.md)
+  - [同步到 TiDB Cloud Lake](/tidb-cloud/data-pipeline-essential-sink-to-lake.md)
+  - 参考
+    - [TiDB Cloud Lake 的 Data Pipeline SQL 兼容性](/tidb-cloud/data-pipeline-lake-sql-compatibility.md)
 - 安全
   - [安全概览](/tidb-cloud/security-overview.md)
   - 身份访问控制
@@ -160,6 +170,7 @@
     - [连接到 Amazon RDS](/tidb-cloud/serverless-private-link-connection-to-aws-rds.md)
     - [连接到阿里云 RDS](/tidb-cloud/serverless-private-link-connection-to-alicloud-rds.md)
     - [连接到 AWS 上的 Confluent Cloud](/tidb-cloud/serverless-private-link-connection-to-aws-confluent.md)
+    - [连接到 Amazon MSK Provisioned](/tidb-cloud/serverless-private-link-connection-to-amazon-msk.md)
     - [连接到阿里云上的自建 Kafka](/tidb-cloud/serverless-private-link-connection-to-self-hosted-kafka-in-alicloud.md)
     - [连接到 AWS 上的自建 Kafka](/tidb-cloud/serverless-private-link-connection-to-self-hosted-kafka-in-aws.md)
   - 审计管理
@@ -173,14 +184,17 @@
   - [抵扣金](/tidb-cloud/tidb-cloud-billing.md#credits)
   - [支付方式设置](/tidb-cloud/tidb-cloud-billing.md#payment-method)
   - [设置通过云提供商的 Marketplace 计费](/tidb-cloud/tidb-cloud-billing.md#billing-from-cloud-provider-marketplace)
+  - [Changefeed 计费](/tidb-cloud/premium/tidb-cloud-billing-ticdc-ccu.md)
   - [管理预算](/tidb-cloud/tidb-cloud-budget.md)
 - 集成
   - [Airbyte](/tidb-cloud/integrate-tidbcloud-with-airbyte.md)
   - [Cloudflare](/tidb-cloud/integrate-tidbcloud-with-cloudflare.md)
+  - [Datadog](/tidb-cloud/monitor-datadog-integration-for-tidb-x.md)
   - [dbt](/tidb-cloud/integrate-tidbcloud-with-dbt.md)
   - [Gitpod](/develop/dev-guide-playground-gitpod.md)
   - [n8n](/tidb-cloud/integrate-tidbcloud-with-n8n.md)
   - [Netlify](/tidb-cloud/integrate-tidbcloud-with-netlify.md)
+  - [New Relic](/tidb-cloud/monitor-new-relic-integration-for-tidb-x.md)
   - [ProxySQL](/develop/dev-guide-proxysql-integration.md)
   - Terraform
     - [Terraform 集成概览](/tidb-cloud/terraform-tidbcloud-provider-overview.md)
@@ -202,6 +216,7 @@
     - 属性
       - [AUTO_INCREMENT](/auto-increment.md)
       - [AUTO_RANDOM](/auto-random.md)
+      - [_tidb_rowid](/tidb-rowid.md)
       - [SHARD_ROW_ID_BITS](/shard-row-id-bits.md)
     - [字面值](/literal-values.md)
     - [Schema 对象名](/schema-object-names.md)
@@ -454,7 +469,7 @@
       - [`schema_unused_indexes`](/sys-schema/sys-schema-unused-indexes.md)
   - [元数据锁](/metadata-lock.md)
   - [TiDB 加速建表](/accelerated-table-creation.md)
-- CLI 参考 ![BETA](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+- TiDB Cloud CLI (ticloud) 参考 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
   - [概述](/tidb-cloud/cli-reference.md)
   - auth
     - [login](/tidb-cloud/ticloud-auth-login.md)
@@ -542,14 +557,17 @@
     - [MSP 客户](/tidb-cloud/managed-service-provider-customer.md)
     - [经销商的客户](/tidb-cloud/cppo-customer.md)
   - [TiDB Cloud Starter 和 Essential 的使用限制](/tidb-cloud/serverless-limitations.md)
-  - [TiDB Cloud 上的 SQL 功能限制](/tidb-cloud/limited-sql-features.md)
+  - [TiDB X 实例上的 SQL 功能限制](/tidb-cloud/limited-sql-features-tidb-x.md)
   - [TiDB 限制](/tidb-limitations.md)
   - [系统变量](/system-variables.md)
   - [服务器状态变量](/status-variables.md)
+  - [权限管理](/privilege-management.md)
   - [表库过滤](/table-filter.md)
   - [外部存储服务的 URI 格式](/external-storage-uri.md)
+  - [为慢查询配置触发规则](/config-slow-query-trigger-rules.md)
   - [数据索引不一致报错](/troubleshoot-data-inconsistency-errors.md)
   - [通知](/tidb-cloud/notifications.md)
+  - [适用于 TiDB Cloud Starter 和 Essential 的项目 API 迁移指南](/tidb-cloud/tidbx-starter-essential-project-api-migration-guide.md)
 - 支持计划
   - [Connected Care 概述](/tidb-cloud/connected-care-overview.md)
   - [Connected Care 详情](/tidb-cloud/connected-care-detail.md)
@@ -560,6 +578,8 @@
       - [通过 Zoom 订阅](/tidb-cloud/monitor-alert-zoom.md)
       - [通过 Flashduty 订阅](/tidb-cloud/monitor-alert-flashduty.md)
       - [通过 PagerDuty 订阅](/tidb-cloud/monitor-alert-pagerduty.md)
+      - [通过 Webhook 订阅](/tidb-cloud/monitor-alert-webhook.md)
+      - [通过 Lark 订阅](/tidb-cloud/monitor-alert-lark.md)
     - Connected：通过 IM 创建工单并订阅更新
       - [通过 Slack 创建工单并订阅工单更新](/tidb-cloud/connected-slack-ticket-creation.md)
       - [通过 Lark 创建工单并订阅工单更新](/tidb-cloud/connected-lark-ticket-creation.md)
@@ -569,4 +589,5 @@
   - [获取支持](/tidb-cloud/tidb-cloud-support.md)
 - 常见问题
   - [TiDB Cloud 常见问题](/tidb-cloud/tidb-cloud-faq.md)
+  - [TiDB X 实例的项目迁移常见问题](/tidb-cloud/tidbx-instance-move-faq.md)
 - [术语表](/tidb-cloud/tidb-cloud-glossary.md)
