@@ -1,6 +1,6 @@
 --- a/src/components/Layout/Header/index.tsx
 +++ b/src/components/Layout/Header/index.tsx
-@@ -168,11 +168,41 @@
+@@ -194,12 +194,42 @@
          [CSS_VAR_LOGO_SCALE]: "1",
        }}
      >
@@ -36,6 +36,7 @@
 +      </Box>
        {bannerVisible && (
          <Box
+           ref={bannerRef}
            sx={{
              position: "fixed",
 -            top: 0,
@@ -43,7 +44,7 @@
              left: 0,
              right: 0,
              zIndex: 10,
-@@ -189,7 +219,9 @@
+@@ -216,7 +246,9 @@
              md: "flex",
            },
            position: "fixed",
@@ -54,7 +55,7 @@
            left: 0,
            right: 0,
            height: HEADER_HEIGHT.SECOND_ROW,
-@@ -244,7 +276,9 @@
+@@ -271,7 +303,9 @@
 
        <Box
          sx={{
@@ -65,7 +66,7 @@
            display: "flex",
            flexDirection: "column",
          }}
-@@ -320,7 +354,9 @@
+@@ -347,7 +381,9 @@
                md: 1,
              },
              position: "sticky",
@@ -78,26 +79,28 @@
              alignItems: "center",
 --- a/src/shared/headerHeight.ts
 +++ b/src/shared/headerHeight.ts
-@@ -12,15 +12,18 @@
-   STICKY_WITHOUT_BANNER_HEIGHT_PX + BANNER_HEIGHT_PX;
-
+@@ -11,17 +11,20 @@
  const px = (value: number) => `${value}px`;
-+const previewHeight = "var(--pc-docs-preview-height, 80px)";
-+const withPreview = (value: number) => `calc(${px(value)} + ${previewHeight})`;
+ const bannerHeight = `var(--pc-docs-banner-height, ${px(BANNER_HEIGHT_PX)})`;
 
++const previewHeight = "var(--pc-docs-preview-height, 80px)";
++
  export const HEADER_HEIGHT = {
 +  PREVIEW: previewHeight,
-   BANNER: px(BANNER_HEIGHT_PX),
+   BANNER_MIN: px(BANNER_HEIGHT_PX),
+   BANNER: bannerHeight,
    FIRST_ROW: px(FIRST_ROW_HEIGHT_PX),
    SECOND_ROW: px(SECOND_ROW_HEIGHT_PX),
 -  WITHOUT_BANNER: px(WITHOUT_BANNER_HEIGHT_PX),
--  WITH_BANNER: px(WITH_BANNER_HEIGHT_PX),
+-  WITH_BANNER: `calc(${px(WITHOUT_BANNER_HEIGHT_PX)} + ${bannerHeight})`,
 -  STICKY_WITHOUT_BANNER: px(STICKY_WITHOUT_BANNER_HEIGHT_PX),
--  STICKY_WITH_BANNER: px(STICKY_WITH_BANNER_HEIGHT_PX),
-+  WITHOUT_BANNER: withPreview(WITHOUT_BANNER_HEIGHT_PX),
-+  WITH_BANNER: withPreview(WITH_BANNER_HEIGHT_PX),
-+  STICKY_WITHOUT_BANNER: withPreview(STICKY_WITHOUT_BANNER_HEIGHT_PX),
-+  STICKY_WITH_BANNER: withPreview(STICKY_WITH_BANNER_HEIGHT_PX),
++  WITHOUT_BANNER: `calc(${px(WITHOUT_BANNER_HEIGHT_PX)} + ${previewHeight})`,
++  WITH_BANNER: `calc(${px(WITHOUT_BANNER_HEIGHT_PX)} + ${bannerHeight} + ${previewHeight})`,
++  STICKY_WITHOUT_BANNER: `calc(${px(STICKY_WITHOUT_BANNER_HEIGHT_PX)} + ${previewHeight})`,
+   STICKY_WITH_BANNER: `calc(${px(
+     STICKY_WITHOUT_BANNER_HEIGHT_PX
+-  )} + ${bannerHeight})`,
++  )} + ${bannerHeight} + ${previewHeight})`,
  } as const;
 
  /**
@@ -131,6 +134,6 @@
  .doc-feature-banner h4,
  .doc-feature-banner h5,
  .doc-feature-banner h6 {
--  scroll-margin-top: 112px;
-+  scroll-margin-top: calc(112px + var(--pc-docs-preview-height));
+-  scroll-margin-top: calc(72px + var(--pc-docs-banner-height, 40px));
++  scroll-margin-top: calc(72px + var(--pc-docs-banner-height, 40px) + var(--pc-docs-preview-height));
  }
