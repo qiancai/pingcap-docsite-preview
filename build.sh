@@ -75,4 +75,6 @@ if [ "$CMD" == "build" ]; then
   replace_image_path
   (cd website-docs && pnpm install --frozen-lockfile && pnpm build)
   move_images
+  # Prevent indexing on every deployment of this preview site.
+  printf '\n/*\n  X-Robots-Tag: noindex\n' >> website-docs/public/_headers
 fi
