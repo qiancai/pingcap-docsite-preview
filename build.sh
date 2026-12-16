@@ -57,6 +57,15 @@ if [ ! -e website-docs/.git ]; then
   # git clone --single-branch --branch master https://github.com/pingcap/website-docs
 fi
 
+# Apply the preview-only UI changes to the cloned website source.
+PREVIEW_PATCH="$SCRIPT_DIR/patches/internal-preview-banner.patch"
+if git -C website-docs apply --check "$PREVIEW_PATCH" 2>/dev/null; then
+  git -C website-docs apply "$PREVIEW_PATCH"
+elif ! git -C website-docs apply --reverse --check "$PREVIEW_PATCH"; then
+  echo "The internal preview banner patch does not match the website source." >&2
+  exit 1
+fi
+
 # Create a symlink to markdown-pages in website-docs/docs.
 if [ ! -e website-docs/docs/markdown-pages ]; then
   ln -s ../../markdown-pages website-docs/docs/markdown-pages

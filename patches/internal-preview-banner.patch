@@ -1,0 +1,136 @@
+--- a/src/components/Layout/Header/index.tsx
++++ b/src/components/Layout/Header/index.tsx
+@@ -168,11 +168,41 @@
+         [CSS_VAR_LOGO_SCALE]: "1",
+       }}
+     >
++      <Box
++        component="aside"
++        aria-label="Internal preview notice"
++        sx={{
++          position: "fixed",
++          top: 0,
++          left: 0,
++          right: 0,
++          zIndex: 12,
++          height: HEADER_HEIGHT.PREVIEW,
++          boxSizing: "border-box",
++          display: "flex",
++          flexWrap: "wrap",
++          alignContent: "center",
++          justifyContent: "center",
++          columnGap: "6px",
++          padding: "8px 16px",
++          backgroundColor: "#fff3cd",
++          color: "#664d03",
++          fontSize: "14px",
++          lineHeight: "20px",
++          textAlign: "center",
++          "& a": { color: "inherit", textDecoration: "underline" },
++        }}
++      >
++        <span>This site is for internal preview only.</span>
++        <a href="https://docs.pingcap.com/">
++          View the official TiDB documentation ↗
++        </a>
++      </Box>
+       {bannerVisible && (
+         <Box
+           sx={{
+             position: "fixed",
+-            top: 0,
++            top: HEADER_HEIGHT.PREVIEW,
+             left: 0,
+             right: 0,
+             zIndex: 10,
+@@ -189,7 +219,9 @@
+             md: "flex",
+           },
+           position: "fixed",
+-          top: bannerVisible ? HEADER_HEIGHT.BANNER : 0,
++          top: bannerVisible
++            ? `calc(${HEADER_HEIGHT.PREVIEW} + ${HEADER_HEIGHT.BANNER})`
++            : HEADER_HEIGHT.PREVIEW,
+           left: 0,
+           right: 0,
+           height: HEADER_HEIGHT.SECOND_ROW,
+@@ -244,7 +276,9 @@
+
+       <Box
+         sx={{
+-          paddingTop: bannerVisible ? HEADER_HEIGHT.BANNER : 0,
++          paddingTop: bannerVisible
++            ? `calc(${HEADER_HEIGHT.PREVIEW} + ${HEADER_HEIGHT.BANNER})`
++            : HEADER_HEIGHT.PREVIEW,
+           display: "flex",
+           flexDirection: "column",
+         }}
+@@ -320,7 +354,9 @@
+               md: 1,
+             },
+             position: "sticky",
+-            top: bannerVisible ? HEADER_HEIGHT.BANNER : 0,
++            top: bannerVisible
++            ? `calc(${HEADER_HEIGHT.PREVIEW} + ${HEADER_HEIGHT.BANNER})`
++            : HEADER_HEIGHT.PREVIEW,
+             zIndex: 9,
+             display: "flex",
+             alignItems: "center",
+--- a/src/shared/headerHeight.ts
++++ b/src/shared/headerHeight.ts
+@@ -12,15 +12,18 @@
+   STICKY_WITHOUT_BANNER_HEIGHT_PX + BANNER_HEIGHT_PX;
+
+ const px = (value: number) => `${value}px`;
++const previewHeight = "var(--pc-docs-preview-height, 80px)";
++const withPreview = (value: number) => `calc(${px(value)} + ${previewHeight})`;
+
+ export const HEADER_HEIGHT = {
++  PREVIEW: previewHeight,
+   BANNER: px(BANNER_HEIGHT_PX),
+   FIRST_ROW: px(FIRST_ROW_HEIGHT_PX),
+   SECOND_ROW: px(SECOND_ROW_HEIGHT_PX),
+-  WITHOUT_BANNER: px(WITHOUT_BANNER_HEIGHT_PX),
+-  WITH_BANNER: px(WITH_BANNER_HEIGHT_PX),
+-  STICKY_WITHOUT_BANNER: px(STICKY_WITHOUT_BANNER_HEIGHT_PX),
+-  STICKY_WITH_BANNER: px(STICKY_WITH_BANNER_HEIGHT_PX),
++  WITHOUT_BANNER: withPreview(WITHOUT_BANNER_HEIGHT_PX),
++  WITH_BANNER: withPreview(WITH_BANNER_HEIGHT_PX),
++  STICKY_WITHOUT_BANNER: withPreview(STICKY_WITHOUT_BANNER_HEIGHT_PX),
++  STICKY_WITH_BANNER: withPreview(STICKY_WITH_BANNER_HEIGHT_PX),
+ } as const;
+
+ /**
+--- a/src/styles/typographyDefine.css
++++ b/src/styles/typographyDefine.css
+@@ -1,3 +1,14 @@
++/* Reserve space for the preview notice before client-side hydration. */
++:root {
++  --pc-docs-preview-height: 80px;
++}
++
++@media (min-width: 900px) {
++  :root {
++    --pc-docs-preview-height: 40px;
++  }
++}
++
+ @define-mixin headings {
+   font-weight: bold;
+ }
+@@ -72,7 +83,7 @@
+ h4,
+ h5,
+ h6 {
+-  scroll-margin-top: 72px;
++  scroll-margin-top: calc(72px + var(--pc-docs-preview-height));
+ }
+
+ .doc-feature-banner h1,
+@@ -81,5 +92,5 @@
+ .doc-feature-banner h4,
+ .doc-feature-banner h5,
+ .doc-feature-banner h6 {
+-  scroll-margin-top: 112px;
++  scroll-margin-top: calc(112px + var(--pc-docs-preview-height));
+ }
