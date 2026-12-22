@@ -16,6 +16,7 @@ TiDB provides various APIs for querying and operating clusters, managing data re
 | [v1beta2](/api/tidb-cloud-api-v1beta2.md) | Manage TiDB Cloud Essential instances (running TiDB version `CLOUD.202603.x` or later) and TiDB Cloud Premium instances. |
 | [v1beta1](/api/tidb-cloud-api-v1beta1.md) | Manage TiDB Cloud Essential instances (running TiDB v8.5.3 or earlier), TiDB Cloud Starter instances, and TiDB Cloud Dedicated clusters, as well as billing, Data Service, and IAM resources. |
 | [v1beta](/api/tidb-cloud-api-v1beta.md) | Manage projects, clusters, backups, imports, and restores for TiDB Cloud Dedicated. |
+| [Lake API](/api/tidb-cloud-lake-api-overview.md) | Manage TiDB Cloud Lake resources, including running SQL queries, managing data sources and data integration tasks, and reading task flows, query history, warehouses, and catalog metadata. |
 
 ## TiDB Self-Managed API
 
@@ -27,4 +28,4 @@ TiDB Self-Managed provides various APIs for TiDB tools to help you manage cluste
 | [Data Migration API](/dm/dm-open-api.md) | Manage DM-master and DM-worker nodes, data sources, and data replication tasks. |
 | [Monitoring API](/tidb-monitoring-api.md) | Get TiDB server running status, table storage information, and TiKV cluster details. |
 | [TiCDC API](/ticdc/ticdc-open-api-v2.md) | Query TiCDC node status and manage replication tasks, including creating, pausing, resuming, and updating operations. |
-| [TiDB Operator API](https://github.com/pingcap/tidb-operator/blob/v1.6.4/docs/api-references/docs.md) | Manage TiDB clusters on Kubernetes, including deployment, upgrades, scaling, backup, and failover. |
+| [TiDB Operator API](https://github.com/pingcap/tidb-operator/blob/{{{.tidb-operator-version}}}/docs/api-references/docs.md) | Manage TiDB clusters on Kubernetes, including deployment, upgrades, scaling, backup, and failover. |
