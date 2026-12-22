@@ -5,7 +5,7 @@ summary: TiDB Cloud Lake supports multiple connection methods to suit different 
 
 # Connect to TiDB Cloud Lake
 
-{{{ .lake }}} supports multiple connection methods to suit different use cases.
+TiDB Cloud Lake supports multiple connection methods to suit different use cases.
 
 ## Quick Selection
 
@@ -19,11 +19,11 @@ summary: TiDB Cloud Lake supports multiple connection methods to suit different 
 
 | Deployment | Format |
 |------------|--------|
-| **{{{ .lake }}}** | `lake://<user>:<pass>@<tenant>.gw.<region>.default.tidbcloud.com:443/<db>?warehouse=<name>` |
+| **TiDB Cloud Lake** | `lake://<user>:<pass>@<tenant>.gw.<region>.default.tidbcloud.com:443/<db>?warehouse=<name>` |
 
 > **Tip:**
 >
-> **{{{ .lake }}}**: Log in → Click **Connect** → Copy the generated DSN
+> **TiDB Cloud Lake**: Log in → Click **Connect** → Copy the generated DSN
 
 ## SQL Clients
 
