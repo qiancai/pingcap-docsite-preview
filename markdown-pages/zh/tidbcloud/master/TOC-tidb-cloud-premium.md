@@ -40,6 +40,7 @@
   - [从 TiDB Cloud Premium 导出数据](/tidb-cloud/premium/premium-export.md)
   - 使用 TiFlash 实现 HTAP
     - [TiFlash 简介](/tiflash/tiflash-overview.md)
+    - [管理 TiFlash 容量](/tidb-cloud/premium/manage-tiflash-capacity.md)
     - [构建 TiFlash 副本](/tiflash/create-tiflash-replicas.md)
     - [使用 TiDB 读取 TiFlash](/tiflash/use-tidb-to-read-tiflash.md)
     - [使用 MPP 模式](/tiflash/use-tiflash-mpp-mode.md)
@@ -129,9 +130,8 @@
   - 将数据导入 TiDB Cloud
     - [从云存储导入示例数据（SQL 文件）](/tidb-cloud/import-sample-data-serverless.md)
     - [从云存储导入 CSV 文件](/tidb-cloud/premium/import-csv-files-premium.md)
-    - [从 Amazon S3 导入 CSV 文件](/tidb-cloud/premium/import-from-s3-premium.md)
     - [从云存储导入 Parquet 文件](/tidb-cloud/import-parquet-files-serverless.md)
-    - [从云存储导入快照文件](/tidb-cloud/import-snapshot-files-serverless.md)
+    - [从云存储导入快照文件](/tidb-cloud/import-snapshot-files-tidb-x.md)
     - [使用 MySQL CLI 导入](/tidb-cloud/premium/import-with-mysql-cli-premium.md)
   - 参考
     - [为 TiDB Cloud 配置外部存储访问](/tidb-cloud/configure-external-storage-access.md)

@@ -40,6 +40,7 @@
   - [TiDB Cloud Premium からデータをエクスポート](/tidb-cloud/premium/premium-export.md)
   - HTAPにTiFlashを使用する
     - [TiFlashの概要](/tiflash/tiflash-overview.md)
+    - [TiFlash 容量を管理する](/tidb-cloud/premium/manage-tiflash-capacity.md)
     - [TiFlashレプリカを作成する](/tiflash/create-tiflash-replicas.md)
     - [TiFlashからデータを読み取る](/tiflash/use-tidb-to-read-tiflash.md)
     - [MPPモードを使用する](/tiflash/use-tiflash-mpp-mode.md)
@@ -129,9 +130,8 @@
   - TiDB Cloudにデータをインポートする
     - [クラウドストレージからサンプルデータ（SQLファイル）をインポートする](/tidb-cloud/import-sample-data-serverless.md)
     - [クラウドストレージからCSVファイルをインポートする](/tidb-cloud/premium/import-csv-files-premium.md)
-    - [Amazon S3からCSVファイルをインポートする](/tidb-cloud/premium/import-from-s3-premium.md)
     - [クラウドストレージからParquetファイルをインポートする](/tidb-cloud/import-parquet-files-serverless.md)
-    - [クラウドストレージからスナップショットファイルをインポートする](/tidb-cloud/import-snapshot-files-serverless.md)
+    - [クラウドストレージからスナップショットファイルをインポートする](/tidb-cloud/import-snapshot-files-tidb-x.md)
     - [MySQL CLI を使用したデータのインポート](/tidb-cloud/premium/import-with-mysql-cli-premium.md)
   - 参照
     - [TiDB Cloudの外部ストレージアクセスを設定する](/tidb-cloud/configure-external-storage-access.md)
